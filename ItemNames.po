@@ -1693,7 +1693,7 @@ msgstr "木質豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Wood Triangle"
-msgstr "木質三角版"
+msgstr "木質三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1717,7 +1717,7 @@ msgstr "樺木豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Birch Triangle"
-msgstr "樺木三角版"
+msgstr "樺木三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1741,7 +1741,7 @@ msgstr "棕櫚豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Palm Triangle"
-msgstr "棕櫚三角版"
+msgstr "棕櫚三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1765,7 +1765,7 @@ msgstr "純淨木豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Clear Planks Triangle"
-msgstr "純淨木三角版"
+msgstr "純淨木三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1797,7 +1797,7 @@ msgstr "石質豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Stone Triangle"
-msgstr "石質三角版"
+msgstr "石質三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1821,7 +1821,7 @@ msgstr "仿古石豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Old Stone Triangle"
-msgstr "仿古石三角版"
+msgstr "仿古石三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1845,7 +1845,7 @@ msgstr "紅磚豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Bricks Triangle"
-msgstr "紅磚三角版"
+msgstr "紅磚三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1957,7 +1957,7 @@ msgstr "鐵製豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Iron Triangle"
-msgstr "鐵製三角版"
+msgstr "鐵製三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -1981,7 +1981,7 @@ msgstr "黃金豎半磚"
 # UnityGame/Assets/Blocksters/Scripts/Gui/DisplayRecipe.cs:77
 # UnityGame/Assets/Blocksters/Scripts/Recipes/RecipeBook.cs:49
 msgid "Gold Triangle"
-msgstr "黃金三角版"
+msgstr "黃金三角塊"
 
 # UnityGame/Assets/Localization/BaseTranslation.cs:46
 # UnityGame/Assets/Localization/BaseTranslation.cs:348
@@ -4118,7 +4118,7 @@ msgid "Dream Brick Stairs"
 msgstr "夢境磚樓梯"
 
 msgid "Dream Bricks Triangle"
-msgstr "夢境磚三角版"
+msgstr "夢境磚三角塊"
 
 msgid "Dream Bricks Half"
 msgstr "夢境磚橫半磚"
