@@ -384,7 +384,7 @@ msgstr "你知道在那座城堡里是什么让我彻夜难眠吗？脚步声。
 
 #. Stripes (desc)
 msgid "Dragon Tigers. Fast, proud, and they don't give up. I respect that, in a professional sense."
-msgstr "幻虎。速度快，骄傲，而且从不放弃。从职业角度来说，我尊重这一点。"
+msgstr "龙虎。速度快，骄傲，而且从不放弃。从职业角度来说，我尊重这一点。"
 
 #. Stripes (desc)
 msgid "They never stopped pacing. Day and night, back and forth. I could hear them through the wall."
@@ -404,7 +404,7 @@ msgstr "它们现在把沙漠当成了家。它们在那里不躲藏，也不需
 
 #. Stripes (desc)
 msgid "Listen for the roar. When one roars, the sand in front of it catches fire, and the fire rolls toward you like a wave. Get out of its way, fast."
-msgstr "注意听它的吼声。当一只幻虎吼叫时，它前方的沙子会着火，火焰会像波浪一样朝你滚过来。赶紧躲开。"
+msgstr "注意听它的吼声。当一只龙虎吼叫时，它前方的沙子会着火，火焰会像波浪一样朝你滚过来。赶紧躲开。"
 
 #. Stripes (intro)
 msgid "Three of them. When one takes a deep breath, that's your cue to move."
@@ -420,7 +420,7 @@ msgstr "三只。你越来越擅长这个了。别告诉任何人是我说的。
 
 #. Stripes (label)
 msgid "Tell Teresa you have slain the Dragon Tigers."
-msgstr "告诉特蕾莎你已经杀死了那些幻虎。"
+msgstr "告诉特蕾莎你已经杀死了那些龙虎。"
 
 #. Hot, Cold and Hard (title)
 msgid "Hot, Cold and Hard"
