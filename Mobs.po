@@ -991,7 +991,7 @@ msgstr "蛇龙"
 # UnityGame/Assets/Localization/T.cs:134 
 # UnityGame/Assets/Blocksters/Scripts/AI/Health.cs:155 
 msgid "FantasyTiger"
-msgstr "幻虎"
+msgstr "龙虎"
 
 msgid "DragonTurtle"
 msgstr "龙龟"
